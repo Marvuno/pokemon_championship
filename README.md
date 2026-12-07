@@ -2,8 +2,6 @@
 
 # 🏆 Pokemon Championship
 
-A single-player Pokemon tournament game for the desktop. Build a career, shape your team, and fight your way to the title.
-
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?logo=qt&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
